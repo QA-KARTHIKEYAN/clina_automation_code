@@ -1,0 +1,17 @@
+package com.automation.pages;
+
+import com.automation.locators.LoginPageLocator;
+
+public class LoginPage extends LoginPageLocator {
+	
+	
+    public void openLoginPage(String url) {
+        driver.get(url);
+    }
+
+    public void login(String user, String pass) {
+        type(USERNAME, user);
+        type(password, pass);
+        click(loginBtn);
+    }
+}

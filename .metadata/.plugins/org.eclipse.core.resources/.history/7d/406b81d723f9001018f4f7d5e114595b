@@ -1,0 +1,13 @@
+public class Hooks {
+	
+	 @Before
+	    public void setUp() {
+	        WebDriver driver = InitiateDriver.startDriver();
+	        CustomDriver.setDriver(driver);
+	    }
+
+	    @After
+	    public void tearDown() {
+	        CustomDriver.quit();
+	    }
+}

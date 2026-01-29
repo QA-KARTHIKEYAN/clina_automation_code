@@ -1,0 +1,16 @@
+package hooks;
+
+public class Hooks {
+	
+    @Before
+    public void beforeScenario() {
+        WebDriver driver = InitiateDriver.startDriver();
+        CustomDriver.setDriver(driver);
+    }
+
+    @After
+    public void afterScenario() {
+        CustomDriver.quit();
+    }
+
+}

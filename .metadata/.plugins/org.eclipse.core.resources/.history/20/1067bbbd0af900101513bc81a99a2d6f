@@ -1,0 +1,23 @@
+package stepdefiniton;
+
+import org.junit.Assert;
+
+import api.ApiUtils;
+import io.cucumber.java.en.Then;
+import io.cucumber.java.en.When;
+
+public class ApiStepDefiniton {
+
+	
+    @When("user calls get api")
+    public void callGetApi() {
+        response = ApiUtils.getRequest("/users");
+    }
+
+    @Then("status code should be {int}")
+    public void verifyStatus(int code) {
+        Assert.assertEquals(response.statusCode(), code);
+    }
+	
+	
+}

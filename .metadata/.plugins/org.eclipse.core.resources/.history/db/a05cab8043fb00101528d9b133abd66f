@@ -1,0 +1,19 @@
+package com.automation.stepdefinitions;
+
+public class LoginSteps {
+	
+    @Given("user is on login page")
+    public void openLoginPage() {
+        CustomDriver.getDriver().get(PropertyFileRead.get("app.url"));
+    }
+    
+    @When("user logs in with valid credentials")
+    public void login() {
+        loginPage.login(
+            PropertyFileRead.get("username"),
+            PropertyFileRead.get("password")
+        );
+    }
+	
+	
+}

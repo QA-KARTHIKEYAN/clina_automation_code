@@ -1,0 +1,21 @@
+package com.automation.driver;
+
+public class InitiateDriver {
+	
+	
+	
+	
+	   public static WebDriver driver;
+
+	    public static WebDriver startDriver() {
+	        String browser = PropertyFileRead.get("browser");
+
+	        if (browser.equalsIgnoreCase("chrome")) {
+	            driver = new ChromeDriver();
+	        } else if (browser.equalsIgnoreCase("edge")) {
+	            driver = new EdgeDriver();
+	        }
+	        driver.manage().window().maximize();
+	        return driver;
+	    }
+}

@@ -1,0 +1,15 @@
+package com.automation.api;
+
+import org.openqa.selenium.remote.Response;
+
+import io.restassured.RestAssured;
+
+public static Response getRequest(String endpoint) {
+    return RestAssured
+            .given()
+            .baseUri(PropertyFileRead.get("api.base.url"))
+            .when()
+            .get(endpoint);
+}
+
+}

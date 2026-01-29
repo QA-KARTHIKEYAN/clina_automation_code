@@ -1,0 +1,33 @@
+package pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class LoginPage {
+	
+	 private final By username = By.id("username");
+	    private final By password = By.id("password");
+	    private final By loginBtn = By.id("login");
+
+	    public void openLoginPage(String url) {
+	        ChromeDriver chromeDriver = new ChromeDriver();
+			chromeDriver.get(url);
+	    }
+
+	    public void login(String user, String pass) {
+	        type(username, user);
+	        type(password, pass);
+	        click(loginBtn);
+	    }
+
+		private void click(By loginBtn2) {
+			// TODO Auto-generated method stub
+			
+		}
+
+		private void type(By username2, String user) {
+			// TODO Auto-generated method stub
+			
+		}
+
+}

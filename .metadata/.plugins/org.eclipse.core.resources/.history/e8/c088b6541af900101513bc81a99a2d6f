@@ -1,0 +1,23 @@
+package hooks;
+
+import org.openqa.selenium.WebDriver;
+
+import driver.CustomDriver;
+import driver.InitiateDriver;
+import io.cucumber.java.After;
+import io.cucumber.java.Before;
+
+public class Hooks {
+	
+    @Before
+    public void beforeScenario() {
+        WebDriver driver = InitiateDriver.startDriver();
+        CustomDriver.setDriver(driver);
+    }
+
+    @After
+    public void afterScenario() {
+        CustomDriver.quit();
+    }
+
+}

@@ -1,0 +1,8 @@
+package utils;
+
+public class RuntimeVariables {
+	
+	  public static String browser;
+	    public static String environment;
+
+}

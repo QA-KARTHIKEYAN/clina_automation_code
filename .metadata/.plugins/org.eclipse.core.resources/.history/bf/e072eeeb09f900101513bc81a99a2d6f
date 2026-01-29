@@ -1,0 +1,10 @@
+package stepdefiniton;
+
+public class WebStepDefiniton {
+	
+    @Given("user is on login page")
+    public void openLoginPage() {
+        CustomDriver.getDriver().get(PropertyFileRead.get("app.url"));
+    }
+
+}

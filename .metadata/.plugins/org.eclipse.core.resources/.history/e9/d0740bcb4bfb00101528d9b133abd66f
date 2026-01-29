@@ -1,0 +1,3 @@
+browser=chrome
+app.url=https://xclinic.latlontech.com/#/doctor
+api.base.url=https://reqres.in/api

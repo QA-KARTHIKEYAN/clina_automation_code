@@ -1,0 +1,14 @@
+package api;
+
+import utils.PropertyFileRead;
+
+public class ApiUtils {
+	
+    public static Response getRequest(String endpoint) {
+        return RestAssured
+                .given()
+                .baseUri(PropertyFileRead.get("api.base.url"))
+                .get(endpoint);
+    }
+
+}
