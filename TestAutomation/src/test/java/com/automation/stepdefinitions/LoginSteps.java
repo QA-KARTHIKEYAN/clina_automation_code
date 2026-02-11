@@ -13,7 +13,7 @@ public class LoginSteps {
 	
     @Given("user navigates to login page")
     public void openLoginPage() {
-        CustomDriver.getDriver().get(PropertyFileRead.get("api.base.url"));
+        CustomDriver.getDriver().get(PropertyFileRead.get("app.url"));
         
     }
     
