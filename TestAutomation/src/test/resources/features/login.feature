@@ -6,3 +6,4 @@ Feature: Login
     Then user navigates to doctor module page
     And Click register a new doctor button for this clinic
     Then Enter new doctor details
+    And Select the dropdown in list
